@@ -69,16 +69,6 @@ Methodology
 5. Data visualization
 6. Operational insight generation
 
-Repository Structure
-
-ProjectFlow-Analytics/
-├── notebooks/
-├── data/
-├── reports/
-├── visualizations/
-├── README.md
-└── requirements.txt
-
 
 Visual Results
 
