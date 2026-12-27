@@ -74,7 +74,6 @@ Visual Results
 
 Engineering Project Status Distribution
 
-
 MRI Scanner Performance Comparison
 
 
