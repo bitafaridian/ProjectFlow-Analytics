@@ -70,11 +70,15 @@ Methodology
 6. Operational insight generation
 
 
-Visual Results
+## Visual Results
 
-Engineering Project Status Distribution
+### Engineering Project Status Distribution
 
-MRI Scanner Performance Comparison
+![Engineering Project Status](visualization/engineering_project_status.png)
+
+### MRI Scanner Performance Comparison
+
+![MRI Scanner Performance](visualization/mri_scanner_performance.png)
 
 
 Limitations
