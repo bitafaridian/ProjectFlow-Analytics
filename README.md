@@ -79,6 +79,13 @@ ProjectFlow-Analytics/
 ├── README.md
 └── requirements.txt
 
+
+Visual Results
+
+Engineering Project Status Distribution
+
+MRI Scanner Performance Comparison
+
 Limitations
 
 All datasets are synthetic and intended exclusively for educational and portfolio purposes.
