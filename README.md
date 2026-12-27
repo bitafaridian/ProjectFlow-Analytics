@@ -74,7 +74,11 @@ Visual Results
 
 Engineering Project Status Distribution
 
+Engineering Project Status
+
 MRI Scanner Performance Comparison
+
+MRI Scanner Performance
 
 Limitations
 
