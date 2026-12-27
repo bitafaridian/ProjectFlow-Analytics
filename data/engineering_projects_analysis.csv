@@ -1,1 +1,11 @@
-
+Project_ID,Project_Name,Planned_Duration_Days,Actual_Duration_Days,Planned_Budget_EUR,Actual_Budget_EUR,Planned_Progress_Percent,Actual_Progress_Percent,Duration_Variance_Days,Budget_Variance_EUR,Budget_Variance_Percent,Progress_Gap_Percent,Project_Status
+P001,Solar Plant Installation,120,135,50000,54000,100,90,15,4000,8.0,10,Needs Attention
+P002,Wind Energy Upgrade,150,145,75000,72000,100,100,-5,-3000,-4.0,0,On Track
+P003,Factory Automation,100,118,40000,46000,100,85,18,6000,15.0,15,Needs Attention
+P004,Battery Storage System,180,195,90000,98000,100,92,15,8000,8.88888888888889,8,Needs Attention
+P005,Production Line Expansion,90,95,35000,37000,100,95,5,2000,5.714285714285714,5,Monitor
+P006,Smart Grid Development,200,220,110000,125000,100,88,20,15000,13.636363636363635,12,Needs Attention
+P007,Industrial Cooling System,110,105,45000,43000,100,100,-5,-2000,-4.444444444444445,0,On Track
+P008,Electric Motor Development,160,175,80000,87000,100,90,15,7000,8.75,10,Needs Attention
+P009,Warehouse Optimization,80,92,30000,34000,100,85,12,4000,13.333333333333334,15,Needs Attention
+P010,Energy Management System,140,150,65000,68000,100,93,10,3000,4.615384615384616,7,Monitor
